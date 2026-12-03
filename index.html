@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StrideX POS</title>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="shoe" viewBox="0 0 120 56"><path d="M4 40c0-6 3-9 8-10l22-6 10-14c2-3 6-3 8 0l6 9c6 4 14 6 26 8 20 3 32 9 32 20v3H4z" fill="currentColor"/><rect x="2" y="42" width="116" height="9" rx="4.5" fill="#0f1b2d" opacity=".85"/><path d="M52 14l8 8M44 20l8 8M62 26l-6 4" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".8"/></symbol></svg>
+<div class="app">
+<header>
+  <div class="logo">Stride<b>X</b></div>
+  <nav><button id="n1" class="on">ขายหน้าร้าน</button><button id="n2">สรุปยอดขาย</button><button id="n3">สต็อก</button></nav>
+  <div class="hr" id="clock"></div>
+</header>
+<div id="v1" class="main">
+  <section class="left">
+    <div class="bar"><input id="q" type="search" placeholder="ค้นหารุ่นรองเท้า หรือสแกนบาร์โค้ด" aria-label="ค้นหา"><div class="chips" id="chips"></div></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <aside class="right">
+    <h2>ตะกร้า <button class="chip" id="clr">ล้าง</button></h2>
+    <div class="lines" id="lines"></div>
+    <div class="sum">
+      <div class="row"><span>ยอดรวม</span><span id="sub">฿0</span></div>
+      <div class="row"><span>ส่วนลด</span><select id="disc"><option value="0">ไม่มี</option><option value="5">5%</option><option value="10">10%</option><option value="15">สมาชิก 15%</option><option value="20">พนักงาน 20%</option></select></div>
+      <div class="row"><span>ภาษีมูลค่าเพิ่ม 7% (รวมในราคา)</span><span id="vat">฿0</span></div>
+      <div class="row big"><span>สุทธิ</span><span id="tot">฿0</span></div>
+      <button class="btn" id="pay" disabled>ชำระเงิน</button>
+    </div>
+  </aside>
+</div>
+<div id="v2" class="left" style="display:none"></div>
+<div id="v3" class="left" style="display:none"></div>
+</div>
+
+<div class="ov" id="o1"><div class="md" id="m1"></div></div>
+<div class="ov" id="o2"><div class="md" id="m2"></div></div>
+
+<script src="app.js"></script>
+</body>
+</html>
